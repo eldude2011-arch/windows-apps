@@ -1,7 +1,7 @@
 {
- "version": "0.2.0",
- "notes": "Controlezi de pe Windows alte PC-uri și Note 8; alegi ecranul la PC-urile cu două ecrane.",
+ "version": "0.2.1",
+ "notes": "Controlezi de pe Windows alte PC-uri și Note 8; alegi ecranul; repornire corectă după actualizare.",
  "file": "RemoteScreenPC.exe",
- "sha256": "d9b55001cd842b6a0f1770ab9205b8b746a23423d6eca54712e3d2b867ec3999",
- "signature": "XfHvkSEVeU+uWNsfMPwVr+q2yq7ROZlQwJXjbYMdG5VERiMNimb5yriWYGy20oyhGKN4n5Dib9MW7eImdmz+t6rvIDoB6a3fT0EQxBaoabkMEzfEoXEZ/rWRa7ZpHxY3d7mE4XuKtdNWKFzqEd7Ong5aM1SZueoy3iBy0D6rFWPmb80WbwSOpVU+PCA6RMySftNIurW+ZU7xWnEekmSNnCvguXaBS719OuE2jjSPGLKQ5hYs1eCKAbGlxeN/wR2+R53kwzCqn73bP4DmrkoS5NztCgEQTnbmuUkxQIML+CkUZ8QbooaBOJ2FSPNisFMAdJ4sKbyMcd8GR8JFOdRUzQwdoU4Z7yAPpUWaW3z5DktaUwfiAIdPGaGSeDFNKc8pBQsCmTy6utt8i0qb4dVGXDaQxQaV2p3qi7jQwJQao0YXOmk4lGpSLV3SFRqOQLkuT/ViIhHc9B8DZwN+xP3XqIMX/e2J7jj8oDT1RAliOA7DWZ4DcSWeDnpiHKYl6DN1"
+ "sha256": "9f10650bf734c52f2d159e6e57fb53b5d1c9af02bd1b4d857888b5af11a91aa4",
+ "signature": "uPBRjGDxB02XWJB4wHzlq1IjHCKFNbHAq/QZjy3256YX40yU7qDK4qMAVPLieD6BOyWNMMHPTC8SMuQ0xWYVjaM7/1vWU1sgV05yHA8IlSVN0pLBeaGsGIhgOwkIYsEdk8swcHQvb7fqySs/DetQ+fvkjFpFrZU3Z6bq/N+1yNMN/aLPLV/yRGi2+RqN/cY11hjeFbJLSKwfHL0xRT/Q+ByFp9VI5v4V2AY+byWG5WEBBdw5oky2Ra65uLrfdKXqmVhAJkdqydeickq4IN79K0nXE94Gv1XsB0fC4ep9fpgKDZcgDAS6GrxcTYTMTG8KlUAGMoA5v1pAS9ZnuVynV/DtJoPmYpzaQ9JXh7xoxwbpQ/clgE5OY7SFIElc4NEb7FnCi6dgAXiqUnoIgeUF9jmg/Z3DcG4ohjrCMrGLHOHEALzvx803Ftak4VVWfPvlIeAhWjYjAuo+B4VFJU7x3MTrAb55H6T+FWowDsYGNySJRSMnuBkhR9vcuJ1pwfMI"
 }
