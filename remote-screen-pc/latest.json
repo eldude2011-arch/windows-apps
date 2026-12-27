@@ -1,7 +1,7 @@
 {
- "version": "0.1.0",
- "notes": "Prima versiune: controlezi PC-ul de pe telefon, cu Remote Screen.",
+ "version": "0.2.0",
+ "notes": "Controlezi de pe Windows alte PC-uri și Note 8; alegi ecranul la PC-urile cu două ecrane.",
  "file": "RemoteScreenPC.exe",
- "sha256": "d87055f396bb6bc85192ab08dd82d099e8e6a7dff2de46935abe19711feb3faf",
- "signature": "PCi81rKgHWrEeVDQiXyWlFTJsRSP2sp1klW0tlM5rRa9Qr5Yzwa4Dt2Ic/9jKRc38JtjghMdfRO5jI3m+XoZ2axCS50rHcSav+9t8zJi6GhZmqNMm6BWAExnd1DPDBELyscauOzQ0l97aipc47XT4RHZmqBzfU+n0xnUOnYSiXxltRlqw75a6etWHL+TN3kV5FEQ9X5NmRoF/kjxigCMAID4iplYNPlm9Pdh1bFlxiQpBRn3CSbLgFCm1PxlWMrAykS6w0GAGc6/kVU8mciqzwqIFzz7V2ZZhfxAqEY5SxJ70ZP78v+u5Ms1wjRSU4Z9Hx4d/5RnTYKtH3X/5PZpvfaKZlbAyJMxHf8onIq0R7OBacgBemMSVGqFs8zumTzQnNyreU3KoEaPiUHcRj7PzDGUZas2hcErQHjBy70prKfUMPqH4Zm1CoQxE2JnSHLVXXjztTI1/he7IJbX8/oi+CdWNLgQs5H/HEfR9MDrcz0G6sjFgMThTm6WldZE5yd7"
+ "sha256": "d9b55001cd842b6a0f1770ab9205b8b746a23423d6eca54712e3d2b867ec3999",
+ "signature": "XfHvkSEVeU+uWNsfMPwVr+q2yq7ROZlQwJXjbYMdG5VERiMNimb5yriWYGy20oyhGKN4n5Dib9MW7eImdmz+t6rvIDoB6a3fT0EQxBaoabkMEzfEoXEZ/rWRa7ZpHxY3d7mE4XuKtdNWKFzqEd7Ong5aM1SZueoy3iBy0D6rFWPmb80WbwSOpVU+PCA6RMySftNIurW+ZU7xWnEekmSNnCvguXaBS719OuE2jjSPGLKQ5hYs1eCKAbGlxeN/wR2+R53kwzCqn73bP4DmrkoS5NztCgEQTnbmuUkxQIML+CkUZ8QbooaBOJ2FSPNisFMAdJ4sKbyMcd8GR8JFOdRUzQwdoU4Z7yAPpUWaW3z5DktaUwfiAIdPGaGSeDFNKc8pBQsCmTy6utt8i0qb4dVGXDaQxQaV2p3qi7jQwJQao0YXOmk4lGpSLV3SFRqOQLkuT/ViIhHc9B8DZwN+xP3XqIMX/e2J7jj8oDT1RAliOA7DWZ4DcSWeDnpiHKYl6DN1"
 }

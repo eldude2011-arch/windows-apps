@@ -1,6 +1,6 @@
-# Remote Screen PC 0.1.0
+# Remote Screen PC 0.2.0
 
-Programul de pe PC pentru Remote Screen: vezi și controlezi PC-ul de pe telefon, prin Wi-Fi sau Tailscale (legătură criptată).
+Programul de pe PC pentru Remote Screen: vezi și controlezi PC-ul de pe telefon sau de pe alt PC, prin Wi-Fi sau Tailscale (legătură criptată). Tot din el controlezi alte PC-uri și telefonul care partajează (Note 8).
 
 **[Descarcă RemoteScreenPC.exe](https://github.com/eldude2011-arch/windows-apps/raw/main/remote-screen-pc/RemoteScreenPC.exe)**
 
